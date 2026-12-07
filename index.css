@@ -404,9 +404,6 @@ body:not(.user-is-tabbing) a:focus {
 /* --------------------------------------- */
 
 
-/* --------------------------------------- */
-/* ----- Header ----- */
-/* --------------------------------------- */
 
 .header {
     background: linear-gradient(rgba(0,0,0, .1), rgba(0,0,0, .4)), 
@@ -421,8 +418,7 @@ body:not(.user-is-tabbing) a:focus {
 .header__text {
     position: absolute;
     top: 50%;
-    left: 2in;
-    transform: translateY(-50%);
+    transform: translate(2in, -50%);
 }
 
 .header__text p {
@@ -441,6 +437,7 @@ body:not(.user-is-tabbing) a:focus {
         transform: scale(.8);
     }
 }
+
 
 
 /* --------------------------------------- */
