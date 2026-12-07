@@ -406,6 +406,10 @@ body:not(.user-is-tabbing) a:focus {
 
 
 
+/* --------------------------------------- */
+/* ----- Header ----- */
+/* --------------------------------------- */
+
 .header {
     background: linear-gradient(rgba(0,0,0, .1), rgba(0,0,0, .4)), 
         url('./images/header.png');
@@ -434,8 +438,25 @@ body:not(.user-is-tabbing) a:focus {
         text-align: center;
     }
 
+    .header__text-box {
+        width: 100%;
+        margin: 0 auto;
+        padding: 0 1.5rem;
+        box-sizing: border-box;
+    }
+
+    .header__text {
+        position: relative;
+        top: auto;
+        left: auto;
+        transform: none;
+        width: 100%;
+        text-align: center;
+    }
+
     .header__text p {
         transform: scale(.8);
+        margin: 1.5rem auto 3.5rem;
     }
 }
 
